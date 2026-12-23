@@ -6,4 +6,4 @@ Technologies : Java 17, Spring Boot, Maven, PostgreSQL, Docker.
 - Developpeur 2 : module employes
 - Developpeur 3 : module projets
 ## Modules
-Modules : Employes (Developpeur 2)
+Modules : Employes (Developpeur 2), Projets (Developpeur 3)
